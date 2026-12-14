@@ -48,6 +48,17 @@ claude plugin marketplace update lucydata
 claude plugin update lucy@lucydata
 ```
 
+## UI/UX QA plugin (`lucy-qa`)
+
+The **`lucy-qa`** plugin adds the `lucy-uiux-qa` skill, which checks Lucy screens in a real browser:
+data against its source, design-system rules, cold/warm performance and skeletons, and WCAG 2.2 AA
+accessibility. It only observes and reports. It needs Node 18+ and Playwright; see
+[plugins/lucy-qa/README.md](plugins/lucy-qa/README.md) (Korean).
+
+```bash
+claude plugin install lucy-qa@lucydata
+```
+
 ## Claude Desktop and claude.ai
 
 This plugin is for Claude Code. In Claude Desktop and claude.ai, use the

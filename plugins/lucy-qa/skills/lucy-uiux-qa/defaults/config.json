@@ -1,0 +1,74 @@
+{
+  "name": "default",
+  "design_docs": [],
+  "source_roots": [
+    "src"
+  ],
+  "extensions": [
+    ".ts",
+    ".tsx",
+    ".css"
+  ],
+  "ui_dir": null,
+  "token_definition_files": [],
+  "runtime_vars": [],
+  "raw_color_allowed": [
+    "(^|/)og(/|$)|opengraph-image|twitter-image",
+    "__tests__"
+  ],
+  "skeleton_files": [
+    "skeleton",
+    "placeholder"
+  ],
+  "banned_imports": [],
+  "ui_wrappers": {},
+  "duplicate_threshold": 0.4,
+  "typography": {},
+  "extra_font_sizes_px": [],
+  "mobile_breakpoint_px": 768,
+  "target_size_px": {
+    "mobile": 44,
+    "minimum": 24
+  },
+  "contrast": {
+    "normal": 4.5,
+    "large": 3,
+    "ui": 3
+  },
+  "page_structure": {},
+  "perf": {
+    "server_env": [],
+    "nocache_header": null,
+    "server_timing_names": [],
+    "auth_cookie_name": null,
+    "local_auth_bypass": null
+  },
+  "a11y": {
+    "axe_tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa"
+    ],
+    "global_focus_rule": null,
+    "skip_link_pattern": "skip to main content|skip|본문",
+    "reflow_width": 320,
+    "tab_limit": 80,
+    "placeholder_glyphs": [
+      "—",
+      "–",
+      "-",
+      "N/A",
+      "n/a"
+    ],
+    "skeleton_selector": "[data-slot='skeleton'],.animate-pulse",
+    "ignore_selector": "nextjs-portal,[data-nextjs-toast],[data-nextjs-dialog-overlay]"
+  },
+  "loading": {
+    "busy_selector": "[role=\"status\"][aria-busy=\"true\"]",
+    "blocking_threshold_ms": 180,
+    "slow_ms": 5000,
+    "overdue_ms": 15000
+  }
+}

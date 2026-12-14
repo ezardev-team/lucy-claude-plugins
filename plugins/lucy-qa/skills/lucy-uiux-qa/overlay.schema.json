@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "keys": {
+    "a11y": "object",
+    "banned_imports": "array",
+    "contrast": "object",
+    "design_docs": "array",
+    "duplicate_threshold": "number",
+    "extensions": "array",
+    "extra_font_sizes_px": "array",
+    "loading": "object",
+    "mobile_breakpoint_px": "number",
+    "name": "string",
+    "page_structure": "object",
+    "perf": "object",
+    "raw_color_allowed": "array",
+    "runtime_vars": "array",
+    "skeleton_files": "array",
+    "source_roots": "array",
+    "target_size_px": "object",
+    "token_definition_files": "array",
+    "typography": "object",
+    "ui_dir": "string",
+    "ui_wrappers": "object"
+  },
+  "rules": true
+}
