@@ -1,0 +1,60 @@
+{
+  "route": "/data/international/korea/public_companies/{id}",
+  "ready": "[data-qa-section]",
+  "viewports": "1440x1000,390x844",
+  "sources": {
+    "aggregate": "/api/v1/pub/dart/company/{id}/aggregate?lang=en"
+  },
+  "edge_case_ids": ["00126380-005930", "00164779-005830", "00105961-095720"],
+  "states": [
+    { "name": "error", "source": "aggregate", "test": "http_error" },
+    { "name": "filing_absent", "source": "aggregate", "path": "filing", "test": "empty" },
+    { "name": "dataset_absent", "source": "aggregate", "path": "ownership", "test": "missing" },
+    { "name": "explicit_none", "source": "aggregate", "path": "ownership.disclosed", "test": "equals", "value": false }
+  ],
+  "fields": [
+    {
+      "field": "ownership.issued_shares",
+      "locator": "[data-qa-field=\"ownership.issued_shares\"]",
+      "source": "aggregate",
+      "path": "ownership.issued_shares",
+      "display": { "kind": "count", "unit_label": "shares", "max_decimals": 1 },
+      "hidden_when": ["dataset_absent", "filing_absent"]
+    },
+    {
+      "field": "debt.principal",
+      "locator": "[data-qa-field=\"debt.principal\"]",
+      "source": "aggregate",
+      "path": "debt.items[0].value",
+      "scale_path": "debt.items[0].scale",
+      "currency_path": "debt.items[0].unit",
+      "display": { "kind": "amount", "max_decimals": 2 }
+    },
+    {
+      "field": "insider.holding_after",
+      "locator": "[data-qa-field=\"insider.holding_after\"]",
+      "source": "aggregate",
+      "path": "insider.max_holding_after",
+      "display": { "kind": "count", "unit_label": "shares", "undisclosed": "—" }
+    },
+    {
+      "field": "insider.unit_price",
+      "locator": "[data-qa-field=\"insider.unit_price\"]",
+      "source": "aggregate",
+      "path": "insider.items[0].price",
+      "display": { "kind": "price", "currency": "KRW", "max_decimals": 2 }
+    },
+    {
+      "field": "filing.receipt_no",
+      "locator": "[data-qa-field=\"filing.receipt_no\"]",
+      "source": "aggregate",
+      "path": "filing.rcept_no",
+      "display": { "kind": "id" },
+      "match": "exact"
+    }
+  ],
+  "unrendered_scan": [
+    { "source": "aggregate", "path": "ownership", "ignore": ["ownership.meta"] },
+    { "source": "aggregate", "path": "debt" }
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  { "group": "list", "name": "companies sort=mktcap", "path": "/api/v1/pub/sec-issuer/list?scope=company-10k&topic=filing_timeline_v6&sort=mktcap&limit=50&offset=0" },
+  { "group": "detail", "name": "article AAPL latest", "path": "/api/v1/pub/sec-filing-article/0000320193?form=10-K&lang=en" },
+  { "group": "funds", "name": "fund S000005931", "path": "/api/v1/pub/sec-series/fund?id=S000005931" }
+]

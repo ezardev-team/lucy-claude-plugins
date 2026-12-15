@@ -1,0 +1,26 @@
+{
+  "scope": "generic+overlay",
+  "plugin": "lucy-qa",
+  "overlay": {
+    "schema": "overlay.schema.json"
+  },
+  "requires": [
+    "node>=18",
+    "Playwright (PLAYWRIGHT_MODULE 또는 NODE_PATH)",
+    "axe-core (A11Y)"
+  ],
+  "lint": {
+    "allow": [
+      {
+        "pattern": "lucy-landing",
+        "files": [
+          "references/principles.md",
+          "references/misread-checklist.md",
+          "references/loading-skeleton-checklist.md",
+          "references/golden-set.md"
+        ],
+        "reason": "과거 검증 사례·결함의 출처 기록(근거). 판정 값은 오버레이에 있음"
+      }
+    ]
+  }
+}

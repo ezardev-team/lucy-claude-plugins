@@ -1,0 +1,14 @@
+{
+  "name": "lucy-qa",
+  "description": "Lucy 화면 UIUX QA 플러그인 — 실제 브라우저로 데이터 정합성·오해 소지 표기, 디자인 시스템·중복 컴포넌트, cold/warm 성능·스켈레톤, 접근성(키보드·스크린리더·대비·reflow), 상태별 표시(빈·오류·권한·대체 데이터)와 조건부 렌더를 역할별 교차 검토로 검증",
+  "version": "1.2.0",
+  "author": {
+    "name": "Lucy Data",
+    "email": "help@lucydata.ai"
+  },
+  "homepage": "https://lucydata.ai",
+  "repository": "https://github.com/ezardev-team/lucy-claude-plugins",
+  "license": "MIT",
+  "keywords": ["lucy", "qa", "uiux", "design-system", "performance", "accessibility", "a11y", "playwright"],
+  "skills": "./skills/"
+}

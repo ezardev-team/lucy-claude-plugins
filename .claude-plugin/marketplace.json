@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude plugins for Lucy services (SEC filings search and more).",
-    "version": "0.2.2"
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -27,6 +27,28 @@
         "mcp",
         "rag",
         "10-K"
+      ]
+    },
+    {
+      "name": "lucy-qa",
+      "source": "./plugins/lucy-qa",
+      "description": "Browser-based UI/UX QA for Lucy screens: data integrity and misleading number formats, design-system and duplicate-component checks, cold/warm performance and skeletons, WCAG 2.2 AA accessibility, and a per-screen state matrix (empty, partial, stale, loading, error, permission-denied, fallback data) with conditional-rendering checks and cross-reviewed findings. Adds the lucy-uiux-qa skill.",
+      "version": "1.2.0",
+      "author": {
+        "name": "Lucy Data",
+        "email": "help@lucydata.ai"
+      },
+      "homepage": "https://lucydata.ai",
+      "category": "development",
+      "keywords": [
+        "lucy",
+        "qa",
+        "uiux",
+        "design-system",
+        "performance",
+        "accessibility",
+        "a11y",
+        "playwright"
       ]
     }
   ]

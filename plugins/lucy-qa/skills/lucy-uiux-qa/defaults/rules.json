@@ -1,0 +1,156 @@
+[
+  {
+    "id": "U2-banned-import",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "금지된 UI 라이브러리 import (banned_imports)"
+  },
+  {
+    "id": "U2-bypass-wrapper",
+    "severity": "P2",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "ui_wrappers 래퍼를 거치지 않고 원본 컴포넌트 직접 사용"
+  },
+  {
+    "id": "U2-button-no-type",
+    "severity": "P2",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "button에 type 없음"
+  },
+  {
+    "id": "U2-submit-type",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "form 밖 submit 버튼"
+  },
+  {
+    "id": "U2-tabs-without-panel",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "Tabs에 대응 패널 없음"
+  },
+  {
+    "id": "U3-duplicate-breadcrumb",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "ui_dir 밖 breadcrumb 직접 구현"
+  },
+  {
+    "id": "U3-raw-table",
+    "severity": "P2",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "공통 Table 대신 raw table"
+  },
+  {
+    "id": "U4-palette-class",
+    "severity": "P2",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "Tailwind 기본 팔레트 클래스"
+  },
+  {
+    "id": "U4-raw-color",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "토큰 대신 원색 값"
+  },
+  {
+    "id": "U4-undefined-var",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "정의되지 않은 CSS 변수 (투명·상속 fallback)"
+  },
+  {
+    "id": "U4-unknown-token-class",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "존재하지 않는 토큰 클래스"
+  },
+  {
+    "id": "U5-arbitrary-type",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "임의 글자 크기"
+  },
+  {
+    "id": "U5-inline-font-size",
+    "severity": "P2",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "인라인 font-size"
+  },
+  {
+    "id": "U5-multiple-h1",
+    "severity": "P1",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "한 파일에 h1 여러 개"
+  },
+  {
+    "id": "U6-arbitrary-spacing",
+    "severity": "P2",
+    "mode": "ui",
+    "layer": "static",
+    "summary": "임의 간격 값"
+  },
+  {
+    "id": "P6-direct-pulse",
+    "severity": "P1",
+    "mode": "perf",
+    "layer": "static",
+    "summary": "공통 Skeleton 대신 직접 animate-pulse"
+  },
+  {
+    "id": "P6-status-ownership",
+    "severity": "P2",
+    "mode": "perf",
+    "layer": "static",
+    "summary": "스켈레톤 status를 하위에서 직접 선언"
+  },
+  {
+    "id": "A2-img-no-alt",
+    "severity": "P1",
+    "mode": "a11y",
+    "layer": "static",
+    "summary": "alt 없는 이미지"
+  },
+  {
+    "id": "A2-icon-button-no-label",
+    "severity": "P1",
+    "mode": "a11y",
+    "layer": "static",
+    "summary": "아이콘만 있는 버튼에 이름 없음"
+  },
+  {
+    "id": "A3-click-non-interactive",
+    "severity": "P1",
+    "mode": "a11y",
+    "layer": "static",
+    "summary": "클릭 가능한 비대화형 요소"
+  },
+  {
+    "id": "A3-outline-none",
+    "severity": "P1",
+    "mode": "a11y",
+    "layer": "static",
+    "summary": "outline-none 후 대체 포커스 표시 없음"
+  },
+  {
+    "id": "A3-positive-tabindex",
+    "severity": "P2",
+    "mode": "a11y",
+    "layer": "static",
+    "summary": "양수 tabIndex"
+  }
+]

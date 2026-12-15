@@ -1,0 +1,14 @@
+{
+  "api": {
+    "url": "/api/v1/pub/sec-issuer/list?scope=company-10k&sort=mktcap&limit={limit}&offset={offset}",
+    "limit": 50,
+    "items": "items",
+    "id": "cik"
+  },
+  "list": {
+    "url": "/data/sec_filings/public_companies?page={page}",
+    "page_start": 1,
+    "link": "a[href*='/data/sec_filings/public_companies/']",
+    "id_pattern": "/public_companies/(\\d{10})"
+  }
+}
