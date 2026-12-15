@@ -32,8 +32,8 @@
     {
       "name": "lucy-qa",
       "source": "./plugins/lucy-qa",
-      "description": "Browser-based UI/UX QA for Lucy screens: data integrity and misleading number formats, design-system and duplicate-component checks, cold/warm performance and skeletons, and WCAG 2.2 AA accessibility. Adds the lucy-uiux-qa skill.",
-      "version": "1.1.0",
+      "description": "Browser-based UI/UX QA for Lucy screens: data integrity and misleading number formats, design-system and duplicate-component checks, cold/warm performance and skeletons, WCAG 2.2 AA accessibility, and a per-screen state matrix (empty, partial, stale, loading, error, permission-denied, fallback data) with conditional-rendering checks and cross-reviewed findings. Adds the lucy-uiux-qa skill.",
+      "version": "1.2.0",
       "author": {
         "name": "Lucy Data",
         "email": "help@lucydata.ai"

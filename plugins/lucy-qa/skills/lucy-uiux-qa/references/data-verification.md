@@ -55,6 +55,8 @@ node <skill>/scripts/report-data.mjs --out <run> --ledger docs/audits/intent-led
 
 `present` / `explicit_none` / `generic` / `dataset_absent` / `filing_absent` / `error`. 요약의 viewport별 상태 분포를 싣는다. 분포가 예상과 크게 다르면(예: 대부분 `dataset_absent`) 원천 연결 문제일 수 있으니 확인 요청으로 올린다. 화면에 `data-qa-state`가 있으면 원천 판별(`page_state`)과 화면 표시(`screen_state`)가 같은지도 본다.
 
+`page_state` 분류는 화면이 상태를 맞게 판별하는지까지만 본다. 각 상태에서 화면이 무엇을 보여 주는지(빈·오류·로딩·권한·대체 데이터)와 `hidden_when` 숨김이 의도된 것인지는 `state-verification.md`의 상태 매트릭스와 숨김 판정으로 확인한다.
+
 ## D5. 오해 소지 표기
 
 스크립트는 M01·M02·M03·M04·M05·M06·M09 후보를 찾는다. 요약 표의 후보마다 화면을 열어 문맥을 보고 판정한다. M07·M08·M10·M11·M12는 스크립트가 찾지 못하므로 대표 종목 화면과 설계 문서를 읽고 직접 점검한다. 리포트는 DART 점검 표 형식을 쓴다:

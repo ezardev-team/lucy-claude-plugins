@@ -30,9 +30,10 @@ export PLAYWRIGHT_MODULE=/abs/path/to/node_modules/playwright
 | UI | Radix Primitives·`components/ui` 사용 규칙, 중복 컴포넌트 후보, 역할 토큰·유령 토큰·원시 색상, 타이포 역할과 computed style, 페이지 위계, 대비·터치 대상 |
 | PERF | 캐시 계층별 cold/warm(server / browser / query), API p50/p95와 Server-Timing, TTFB·FCP·LCP·CLS·ready, 조회 vs 렌더 시간·데이터량, 로딩 소유권, 스켈레톤 ↔ 실제 화면 박스 비교 |
 | A11Y | WCAG 2.2 AA: axe, lang·title·landmark·제목 단계·alt·컨트롤 이름·입력 라벨·표 헤더, Tab 순회(skip link, 포커스 표시·가림, 키보드 트랩), 320px reflow, 텍스트 간격, reduced motion, busy·스켈레톤 노출, `—`처럼 보조기기에서 안 읽히는 데이터 표기, 대비·터치 대상, 키보드 흐름·스크린리더 표본 |
-| ALL | 네 모드 병렬 실행 후 리포트 하나로 병합 |
+| STATE | 화면·컴포넌트마다 상태 매트릭스(데이터 있음·빈 데이터·일부 필드 누락·null/0/음수/극단값·오래된 데이터·로딩·오류·권한 없음·대체 데이터), 실제 데이터와 구별되지 않는 placeholder·캐시·기본값·mock 값, 조건부 렌더 양쪽 분기와 숨김 판정, 역할 5개(데이터 정합성·렌더·흐름·접근성·반박자)의 교차 검토. 모든 모드에서 함께 수행 |
+| ALL | 다섯 모드 병렬 실행 후 리포트 하나로 병합 |
 
-수준: quick / standard(기본) / full. 리포트는 GO / CONDITIONAL-GO / NO-GO 판정, 분모, 결함, 전후 비교, 의도 확인 요청, 미검증 항목, 재현 명령을 담습니다.
+수준: quick / standard(기본) / full. 리포트는 GO / CONDITIONAL-GO / NO-GO 판정, 분모, 상태 매트릭스, 조건부 렌더, 교차 검토를 거친 결함, 전후 비교, 의도 확인 요청, 미검증 항목, 재현 명령을 담습니다. 실행하지 못한 상태는 통과가 아니라 미검증으로 씁니다.
 
 사용 예:
 
@@ -41,6 +42,7 @@ lucy-landing의 IPO 상세 화면 데이터 전 종목 검증해줘 (full)
 이 브랜치 UI가 디자인 시스템 지켰는지, 중복 컴포넌트 없는지 봐줘
 펀드 상세 cold/warm 성능이랑 스켈레톤 확인해줘
 이 화면 접근성 검증해줘 (키보드·스크린리더)
+이 카드 빈 상태·오류·권한 없을 때 어떻게 보이는지, mock이나 기본값이 실제 값처럼 나오는 데 없는지 봐줘
 phase2 화면 QA 돌려줘
 ```
 
@@ -51,6 +53,7 @@ Phase 2 신규 화면은 검증 대상 값에 `data-qa-field="<섹션>.<필드>"
 ## 산출물
 
 - 원시 증거: 대상 레포 `reports/uiux-qa/<YYYY-MM-DD>-<scope>/` (gitignore 권장) — `results.jsonl`, 요약 md/json, 스크린샷, `gallery.html`
+- 상태 매트릭스·조건 표: `<run>/state-matrix.md`, 주입 스크립트도 같은 폴더
 - 요약 리포트: 대상 레포 `docs/audits/<scope>-<YYYY-MM-DD>.md`
 - 의도 원장: 대상 레포 `docs/audits/intent-ledger.md`
 
